@@ -1,0 +1,17 @@
+# Ignore the cloned source code directories
+/sundials/
+/superlu/
+
+# Ignore the installation directory
+/install/
+
+# Ignore any build directories
+*/build/
+
+# Ignore compiled files and archives
+*.so
+*.a
+*.o
+*.zip
+*.tar.gz
+
